@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Microsoft Learn Dot Net Project/1.0.0": {
+        "runtime": {
+          "Microsoft Learn Dot Net Project.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Microsoft Learn Dot Net Project/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

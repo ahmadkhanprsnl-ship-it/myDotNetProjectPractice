@@ -1,0 +1,33 @@
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\appsettings.Development.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\appsettings.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\Microsoft Learn Dot Net Project.staticwebassets.runtime.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\Microsoft Learn Dot Net Project.staticwebassets.endpoints.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\Microsoft Learn Dot Net Project.exe
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\Microsoft Learn Dot Net Project.deps.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\Microsoft Learn Dot Net Project.runtimeconfig.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\Microsoft Learn Dot Net Project.dll
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\bin\Debug\net8.0\Microsoft Learn Dot Net Project.pdb
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.AssemblyInfoInputs.cache
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.AssemblyInfo.cs
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.csproj.CoreCompileInputs.cache
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.MvcApplicationPartsAssemblyInfo.cache
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.RazorAssemblyInfo.cache
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.RazorAssemblyInfo.cs
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\scopedcss\bundle\Microsoft Learn Dot Net Project.styles.css
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\scopedcss\projectbundle\Microsoft Learn Dot Net Project.bundle.scp.css
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\staticwebassets.build.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\staticwebassets.development.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\swae.build.ex.cache
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.dll
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\refint\Microsoft Learn Dot Net Project.dll
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.pdb
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\Microsoft Learn Dot Net Project.genruntimeconfig.cache
+C:\myDevOpsProjects\Microsoft Learn Dot Net Project\obj\Debug\net8.0\ref\Microsoft Learn Dot Net Project.dll
